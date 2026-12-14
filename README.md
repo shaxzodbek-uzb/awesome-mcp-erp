@@ -41,6 +41,7 @@ Entries are real, maintained, and documented projects, each with a one-line note
 *MCP servers for CRM and sales platforms — contacts, companies, deals, pipelines, and activities.*
 
 - [HubSpot MCP Server](https://developers.hubspot.com/ai-tools/mcp) - Official HubSpot MCP server (npm @hubspot/mcp-server) giving agents read/write access to CRM contacts, companies, deals, tickets, and engagements.
+- [Lead Scorer MCP](https://lead-scorer.com/docs/mcp) - Official OAuth MCP server for reviewing B2B lead lists, qualifying prospects by offer, and tracking sales opportunities from an AI client.
 - [Salesforce DX MCP Server](https://github.com/salesforcecli/mcp) - Official Salesforce MCP server exposing 60+ tools for reading and managing Salesforce orgs, metadata, data, code analysis, and LWC development.
 - [Zoho MCP](https://www.zoho.com/mcp/) - Official Zoho MCP platform connecting AI agents to Zoho CRM and other Zoho apps via standardized tools and data models.
 - [attio-mcp-server (kesslerio)](https://github.com/kesslerio/attio-mcp-server) - Community MCP server for Attio CRM covering deals, tasks, lists, people, companies, records, and notes through consolidated operations.
